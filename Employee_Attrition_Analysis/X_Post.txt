@@ -1,0 +1,7 @@
+Wrapped up Week 1 of my Data Science Internship @analystlabafric! 📊
+
+Built an Employee Attrition Analysis (EDA) on the IBM HR dataset — explored workforce composition, attrition rates by department/role, and factors like overtime & income.
+
+Key find: overtime workers leave at ~3x the rate of others.
+
+#AnalystLabAfrica

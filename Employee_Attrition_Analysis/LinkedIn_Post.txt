@@ -1,0 +1,18 @@
+Excited to share that I've completed Week 1 of my Data Science Internship with AnalystLab Africa! 🚀
+
+For my first project, I worked as a Junior Data Scientist on an Employee Attrition Analysis for a simulated manufacturing client, using the IBM HR Analytics dataset (1,470 employee records).
+
+This week focused on Business Understanding & Exploratory Data Analysis — before jumping into predictive modelling, I learned how important it is to really understand the business problem and the data first.
+
+Some of what the analysis uncovered:
+📊 Overall attrition rate: 16.1%
+📊 Employees working overtime leave at ~3x the rate of those who don't (30.5% vs 10.4%)
+📊 Sales has the highest departmental attrition rate at 20.6%
+📊 Sales Representatives have the highest attrition rate by job role, at 39.8%
+📊 Employees who left earned less on average and had shorter tenure than those who stayed
+
+I practiced data loading and inspection, exploratory data analysis, and data visualisation using Python, Pandas, NumPy, Matplotlib, and Seaborn — and worked on translating raw numbers into clear, business-focused insights for HR decision-makers.
+
+Grateful for this hands-on opportunity to build my Data Science skills with AnalystLab Africa. Looking forward to Week 2!
+
+#AnalystLabAfrica #DataScience #DataAnalytics #Python #EDA #HRAnalytics #EmployeeAttrition #InternshipJourney #WomenInTech #DataScienceInternship
